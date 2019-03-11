@@ -7,6 +7,8 @@ Call Stack은 여러 함수들(functions)을 호출하는 스크립트에서 해
 * 메인 함수가 끝나면 인터프리터는 스택을 제거하고 메인 코드 목록에서 중단된 실행을 다시 시작합니다.
 * 스택이 할당된 공간보다 많은 공간을 차지하면 "stack overflow" 에러가 발생합니다.
 
+****
+
 ```javascript 
 function three(){
     console.log("i love js!");
