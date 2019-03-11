@@ -25,4 +25,4 @@ function zero(){
 zero();
 ```
 
-![Alt text](https://hudi.kr/wp-content/uploads/2018/03/%EC%8A%AC%EB%9D%BC%EC%9D%B4%EB%93%9C1.png)
+![Alt text](https://cdn-images-1.medium.com/max/1600/1*i9nTlOSPH3q-sCd5-WHg-g.png)
