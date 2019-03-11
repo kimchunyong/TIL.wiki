@@ -1,6 +1,7 @@
 # Call Stack
 Call Stack은 여러 함수들(functions)을 호출하는 스크립트에서 해당 위치를 추적하는 인터프리터 (웹 브라우저의 자바스크립트 인터프리터같은)를 위한 메커니즘입니다. 현재 어떤 함수가 동작하고있는 지, 그 함수 내에서 어떤 함수가 동작하는 지, 다음에 어떤 함수가 호출되어야하는 지 등을 제어합니다.
 ****
+![Alt text](https://cdn-images-1.medium.com/max/1600/1*i9nTlOSPH3q-sCd5-WHg-g.png)
 
 * 스크립트가 함수를 호출하면 인터프리터는 이를 호출 스택에 추가한 다음 함수를 수행하기 시작합니다.
 * 해당 함수에 의해 호출되는 모든 함수는 호출 스택에 추가되고 호출이 도달하는 위치에서 실행합니다.
@@ -25,4 +26,3 @@ function zero(){
 zero();
 ```
 
-![Alt text](https://cdn-images-1.medium.com/max/1600/1*i9nTlOSPH3q-sCd5-WHg-g.png)
