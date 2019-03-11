@@ -25,3 +25,4 @@ function zero(){
 }
 zero();
 ```
+[Call Stack](https://www.notion.so/reactdev/Call-Stack-809e3af85f774ff49b5f9b8b1045abd0)
