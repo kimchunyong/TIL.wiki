@@ -26,4 +26,4 @@ function zero(){
 zero();
 ```
 
-![Alt text](/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Ff20c5a08-d0fc-49ab-920f-35c799da8969%2F_1.png)
+![Alt text](https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Ff20c5a08-d0fc-49ab-920f-35c799da8969%2F_1.png)
