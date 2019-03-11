@@ -9,16 +9,16 @@ Call Stack은 여러 함수들(functions)을 호출하는 스크립트에서 해
 
 ```javascript 
 function three(){
-	console.log("i love js!");
+    console.log("i love js!");
 }
 function two(){
-	three();
+    three();
 }
 function one(){
-	two();
+    two();
 }
 function zero(){
-	one();
+    one();
 }
 zero();
 ```
